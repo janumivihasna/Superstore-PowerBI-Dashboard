@@ -41,3 +41,18 @@ Sample Superstore Dataset from Kaggle.
 
 ## Author
 Power BI Dashboard Project
+
+## Project Objectives
+- Analyze sales performance.
+- Identify profitable product categories.
+- Understand customer purchasing patterns.
+- Monitor business performance using interactive dashboards.
+
+## Technologies
+- Power BI
+- DAX
+- Power Query
+- Excel
+
+## Project Status
+Completed
