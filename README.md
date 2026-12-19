@@ -1,1 +1,29 @@
-# Superstore-PowerBI-Dashboard
+# Superstore Sales Performance Dashboard
+
+## Project Overview
+This project is an interactive Sales Performance Dashboard developed using Microsoft Power BI.
+
+## Tools Used
+- Microsoft Power BI Desktop
+- Power Query
+- DAX
+- Kaggle Superstore Dataset
+
+## Dashboard Pages
+1. Home Page
+2. Sales Overview
+3. Sales Analysis
+4. Performance Dashboard
+
+## Key Features
+- Total Sales and Profit analysis
+- Monthly Sales Trends
+- Category-wise Sales Analysis
+- Customer Performance
+- Profitability Analysis
+
+## Dataset
+Sample Superstore Dataset from Kaggle.
+
+## Author
+Power BI Dashboard Project
