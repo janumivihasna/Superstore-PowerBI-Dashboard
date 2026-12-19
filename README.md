@@ -35,6 +35,7 @@ This project is an interactive Sales Performance Dashboard developed using Micro
 
 ### Performance
 ![Performance](Performance%20page.jpg)
+
 ## Dataset
 Sample Superstore Dataset from Kaggle.
 
