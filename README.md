@@ -22,6 +22,19 @@ This project is an interactive Sales Performance Dashboard developed using Micro
 - Customer Performance
 - Profitability Analysis
 
+## Dashboard Preview
+
+### Home Page
+![Home Page](Home%20page.jpg)
+
+### Sales Overview
+![Sales Overview](Sales%20Overview%20page.jpg)
+
+### Sales Analysis
+![Sales Analysis](Sales%20Analysis%20page.jpg)
+
+### Performance
+![Performance](Performance%20page.jpg)
 ## Dataset
 Sample Superstore Dataset from Kaggle.
 
